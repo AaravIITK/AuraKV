@@ -1,0 +1,12 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database storage files (WAL logs)
+*.log
+wal.log
+
+# IDE settings
+.vscode/
+.idea/
